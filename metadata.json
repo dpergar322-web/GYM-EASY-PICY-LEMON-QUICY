@@ -1,0 +1,6 @@
+{
+  "name": "Kinetix Gym Tracker",
+  "description": "App integral para rutinas de gimnasio, los mejores ejercicios por grupo muscular, comparativa de fotos de progreso y estadísticas detalladas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
